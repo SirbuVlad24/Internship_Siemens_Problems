@@ -1,0 +1,62 @@
+erDiagram
+
+    COFFEE_SHOP {
+        int shop_id PK
+        varchar name
+        varchar address
+    }
+
+    BARISTA {
+        int barista_id PK
+        varchar name
+        int shop_id FK
+    }
+
+    CUSTOMER {
+        int customer_id PK
+        varchar name
+        varchar email
+        int loyalty_points
+        enum member_type
+    }
+
+    ORDER {
+        int order_id PK
+        int customer_id FK
+        int barista_id FK
+        datetime timestamp
+        decimal total_price
+    }
+
+    ORDER_ITEM {
+        int item_id PK
+        int order_id FK
+        int beverage_id FK
+        decimal item_total
+    }
+
+    BEVERAGE {
+        int beverage_id PK
+        enum beverage_type
+        enum size
+        decimal base_price
+    }
+
+    EXTRA {
+        int extra_id PK
+        enum extra_type
+        decimal additional_cost
+    }
+
+    ORDER_ITEM_EXTRA {
+        int item_id FK
+        int extra_id FK
+    }
+
+    COFFEE_SHOP ||--o{ BARISTA : "employs"
+    CUSTOMER ||--o{ ORDER : "places"
+    BARISTA ||--o{ ORDER : "prepares"
+    ORDER ||--|{ ORDER_ITEM : "contains"
+    BEVERAGE ||--o{ ORDER_ITEM : "is ordered in"
+    ORDER_ITEM ||--o{ ORDER_ITEM_EXTRA : "has"
+    EXTRA ||--o{ ORDER_ITEM_EXTRA : "refers to"

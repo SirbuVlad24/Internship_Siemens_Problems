@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Internship_Siemens_Problems\\Problem_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\interfaces\\iproductanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\interfaces\\iproductanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\services\\productanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\services\\productanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\services\\dataseedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\services\\dataseedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|d:\\internship_siemens_problems\\problem_2\\problem_2\\services\\consoleuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200BAC75-F092-4A40-9758-A900FF7847C4}|Problem_2\\Problem_2.csproj|solutionrelative:problem_2\\services\\consoleuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductAnalytics.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\ProductAnalytics.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Services\\ProductAnalytics.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\ProductAnalytics.cs",
+              "RelativeToolTip": "Problem_2\\Services\\ProductAnalytics.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:53:03.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Services\\OrderService.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\OrderService.cs",
+              "RelativeToolTip": "Problem_2\\Services\\OrderService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:53:02.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataSeedingService.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\DataSeedingService.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Services\\DataSeedingService.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\DataSeedingService.cs",
+              "RelativeToolTip": "Problem_2\\Services\\DataSeedingService.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:53:02.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConsoleUIService.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\ConsoleUIService.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Services\\ConsoleUIService.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Services\\ConsoleUIService.cs",
+              "RelativeToolTip": "Problem_2\\Services\\ConsoleUIService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:53:01.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Models\\OrderItem.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Problem_2\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:53:01.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Models\\Order.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Models\\Order.cs",
+              "RelativeToolTip": "Problem_2\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:53:00.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Models\\Customer.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Models\\Customer.cs",
+              "RelativeToolTip": "Problem_2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:53:00.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductAnalytics.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Interfaces\\IProductAnalytics.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Interfaces\\IProductAnalytics.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Interfaces\\IProductAnalytics.cs",
+              "RelativeToolTip": "Problem_2\\Interfaces\\IProductAnalytics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:52:59.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Interfaces\\IOrderService.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "Problem_2\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:52:58.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Program.cs",
+              "RelativeDocumentMoniker": "Problem_2\\Program.cs",
+              "ToolTip": "D:\\Internship_Siemens_Problems\\Problem_2\\Problem_2\\Program.cs",
+              "RelativeToolTip": "Problem_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:52:29.468Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

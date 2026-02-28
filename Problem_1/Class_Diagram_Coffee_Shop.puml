@@ -1,0 +1,98 @@
+@startuml CoffeeShop_ClassDiagram
+
+enum BeverageType {
+  Espresso
+  Latte
+  Capuccino
+}
+
+enum Size {
+  Small
+  Medium
+  Large
+}
+
+enum ExtraType {
+  Extra_shot
+  Vanilla_syrup
+  Caramel_syrup
+  Whipped_cream
+}
+
+class Beverage {
+  - beverageType : BeverageType
+  - size : Size
+  - basePrice : double
+  + getPrice() : double
+  + getDescription() : String
+}
+
+class Extra {
+  - extraType : ExtraType
+  - additionalCost : double
+  + getCost() : double
+  + getDescription() : String
+}
+
+class OrderItem {
+  - beverage : Beverage
+  - extras : List<Extra>
+  + getItemTotal() : double
+}
+
+class Order {
+  - orderId : int
+  - timestamp : DateTime
+  - totalPrice : double
+  + calculateTotal() : double
+  + getPointsEarned() : int
+}
+
+abstract class Customer {
+  - customerId : int
+  - name : String
+  - email : String
+  - loyaltyPoints : int
+  + earnPoints(amount : double) : void
+  + redeemPoints(points : int) : boolean
+  + {abstract} getPointsMultiplier() : int
+}
+
+class RegularMember {
+  + getPointsMultiplier() : int
+}
+
+class GoldMember {
+  + getPointsMultiplier() : int
+}
+
+class Barista {
+  - baristaId : int
+  - name : String
+  - coffeeShop : CoffeeShop
+  + prepareOrder(order : Order) : void
+}
+
+class CoffeeShop {
+  - shopId : int
+  - name : String
+  - address : String
+  + getMenu() : List<Beverage>
+  + getBaristas() : List<Barista>
+}
+
+Customer <|-- RegularMember
+Customer <|-- GoldMember
+
+Customer "1" --> "0..*" Order       : places >
+Barista  "1" --> "0..*" Order       : prepares >
+Order    "1" *-- "1..*" OrderItem   : contains >
+OrderItem "1" *-- "1"  Beverage     : has >
+OrderItem "1" o-- "0..*" Extra      : customized with >
+CoffeeShop "1" *-- "1..*" Barista   : employs >
+
+Beverage ..> BeverageType
+Beverage ..> Size
+Extra    ..> ExtraType
+
+@enduml
